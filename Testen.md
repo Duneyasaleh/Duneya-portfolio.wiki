@@ -8,3 +8,6 @@ Ik ontving veel waardevolle feedback, waarvan sommige punten kritieke issues war
 
 Wat betreft de kleuren, de feedback was verdeeld. Sommigen vonden dat het design door het veelvuldige gebruik van roze meteen aan Duneya deed denken, terwijl anderen het te roze vonden. Ondanks de gemengde reacties heb ik besloten om door te gaan met deze kleuren, omdat ze echt bij mij passen.
 
+https://github.com/Duneyasaleh/Duneya-portfolio/issues/14
+https://github.com/Duneyasaleh/Duneya-portfolio/issues/16
+https://github.com/Duneyasaleh/Duneya-portfolio/issues/13
