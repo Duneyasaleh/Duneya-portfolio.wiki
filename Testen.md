@@ -1,3 +1,5 @@
+## Design reviews
+
 Ik had het geluk om mijn design te kunnen presenteren aan mijn klasgenoten en om feedback te vragen. Tijdens mijn presentatie heb ik mijn Figma-design aan hen laten zien. De feedback die ik kreeg, was dat ik goed moest kijken naar mijn kleurgebruik, omdat ik veel roze tinten gebruik.
 
 Ik stelde doorvragen omdat ik twijfels had over de indeling die ik had gemaakt. Mijn vraag aan hen was wat ze zouden vinden van meerdere pagina's voor een portfolio, omdat ik tijdens hun presentaties zag dat zij voornamelijk werkten met one-page designs. Daarnaast vroeg ik of ze vonden dat ik te veel tekst had gebruikt.
